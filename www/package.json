@@ -33,8 +33,8 @@
   "main": "n/a",
   "scripts": {
     "copybuild": "mkdirp public/dist && cpy ../dist/*.js public/dist",
-    "build": "npm run copybuild && gatsby build",
-    "start": "gatsby develop",
+    "build": "node init && npm run copybuild && gatsby build",
+    "start": "node init && gatsby develop",
     "test": "echo \"Error: no test specified\" && exit 1"
   }
 }
